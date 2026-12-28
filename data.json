@@ -1,0 +1,142 @@
+{
+  "site": {
+    "brandName": "JepangKuy",
+    "whatsappNumber": "6281234567890",
+    "whatsappDisplay": "+62 812-3456-7890",
+    "email": "info@jepangkuy.com",
+    "address": "Jl. Pelajar No. 45, Denpasar, Bali",
+    "hours": "Senin–Sabtu, 09.00–20.00 WITA",
+    "activeBatch": "Batch Januari 2027 Dibuka",
+    "socials": [
+      { "label": "Instagram (@jepangkuy)", "url": "https://instagram.com" },
+      { "label": "YouTube Channel", "url": "https://youtube.com" },
+      { "label": "TikTok (@jepangkuy)", "url": "https://tiktok.com" }
+    ]
+  },
+  "programs": [
+    {
+      "id": "Kelas Dasar (N5)",
+      "category": "pemula",
+      "code": "Pemula · N5",
+      "jp": "初級",
+      "featured": false,
+      "summary": "Dirancang untuk pemula total. Belajar membaca Hiragana, Katakana, pola kalimat inti, dan percakapan harian.",
+      "duration": "3 Bulan",
+      "frequency": "3× seminggu",
+      "mode": "Offline / Online",
+      "feeNote": "Tersedia skema bertahap",
+      "topics": [
+        "Penguasaan penuh huruf Hiragana & Katakana serta aturan pelafalan panjang/pendek.",
+        "Pengenalan kanji dasar harian yang paling sering ditemui di Jepang.",
+        "Pola tata bahasa N5: partikel inti, perubahan bentuk kata kerja (masu, te, nai).",
+        "Simulasi percakapan: perkenalan, waktu, belanja, arah jalan, dan jadwal harian."
+      ]
+    },
+    {
+      "id": "Persiapan JLPT (N4 - N3)",
+      "category": "jlpt",
+      "code": "Populer · JLPT",
+      "jp": "中級試験",
+      "featured": true,
+      "summary": "Pembahasan tata bahasa lanjutan, perluasan kosakata & kanji, serta strategi menaklukkan soal listening dan reading.",
+      "duration": "4 Bulan",
+      "frequency": "4× seminggu",
+      "mode": "Offline / Hybrid / Online",
+      "feeNote": "Termasuk tryout berkala",
+      "topics": [
+        "Pemetaan bunpou N4 menuju N3 dengan perbandingan pola yang sering tertukar.",
+        "Latihan baca cepat (dokkai) untuk teks panjang, memo, dan pengumuman.",
+        "Drill mendengarkan (choukai) berkecepatan asli ujian JLPT & JFT-Basic.",
+        "Tryout rutin lengkap dengan evaluasi nilai per bagian."
+      ]
+    },
+    {
+      "id": "Kelas Tokutei Ginou (SSW)",
+      "category": "karier",
+      "code": "Karier · SSW",
+      "jp": "特定技能",
+      "featured": false,
+      "summary": "Pelatihan bahasa dan kosakata spesifik dunia kerja (hospitality, kaigo, manufaktur) plus simulasi wawancara kerja.",
+      "duration": "Fleksibel",
+      "frequency": "Intensif batch",
+      "mode": "Offline / Online",
+      "feeNote": "Bimbingan persiapan interview",
+      "topics": [
+        "Kosakata dan instruksi operasional sesuai sektor kerja pilihan.",
+        "Dasar keigo (bahasa sopan) dan etos kerja Jepang (aisatsu, hou-ren-so).",
+        "Penyusunan perkenalan diri (jiko-shoukai) dan CV bergaya Jepang.",
+        "Simulasi tanya jawab interview dengan umpan balik langsung."
+      ]
+    },
+    {
+      "id": "Kelas Privat / Kaiwa",
+      "category": "pemula",
+      "code": "1-on-1 · Fleksibel",
+      "jp": "個人会話",
+      "featured": false,
+      "summary": "Belajar fokus satu lawan satu dengan jadwal bebas. Cocok untuk pekerja shift, persiapan liburan, atau kejar target cepat.",
+      "duration": "Paket sesi",
+      "frequency": "Bebas diatur",
+      "mode": "Online / Tatap muka",
+      "feeNote": "Materi sesuai kebutuhanmu",
+      "topics": [
+        "Tes pemetaan awal singkat untuk menyusun kurikulum pribadi.",
+        "Porsi latihan bicara lebih tinggi dibanding kelas reguler.",
+        "Jadwal dapat dijadwalkan ulang sesuai ketentuan sebelum sesi.",
+        "Fokus bebas: kaiwa santai, JLPT kejar tayang, atau bahasa bisnis."
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "program": "Kelas Dasar (N5)",
+      "label": "Reguler Pagi",
+      "hariJam": "Senin, Rabu, Jumat · 09.00–11.00",
+      "mode": "Offline Denpasar",
+      "status": "terbuka",
+      "note": "Jadwal Reguler Pagi (Sen/Rab/Jum 09.00 WITA)"
+    },
+    {
+      "program": "Kelas Dasar (N5)",
+      "label": "Kelas Karyawan",
+      "hariJam": "Selasa, Kamis, Sabtu · 18.30–20.30",
+      "mode": "Live Online",
+      "status": "terbatas",
+      "note": "Jadwal Kelas Karyawan (Sel/Kam/Sab 18.30 WITA)"
+    },
+    {
+      "program": "Persiapan JLPT (N4 - N3)",
+      "label": "Intensif Ujian",
+      "hariJam": "Senin–Kamis · 16.00–18.00",
+      "mode": "Hybrid",
+      "status": "penuh",
+      "note": "Batch intensif sedang penuh — waiting list batch berikutnya"
+    },
+    {
+      "program": "Kelas Tokutei Ginou (SSW)",
+      "label": "Hospitality, Kaigo, Manufaktur",
+      "hariJam": "Menyesuaikan kelompok batch",
+      "mode": "Offline Denpasar",
+      "status": "konsultasi",
+      "note": "Konsultasi jadwal batch SSW"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Apakah harus sudah bisa baca Hiragana sebelum masuk kelas N5?",
+      "answer": "Tidak perlu. Minggu-minggu awal Kelas Dasar (N5) dirancang khusus dari nol untuk mengenalkan Hiragana, Katakana, pelafalan dasar, dan ungkapan sehari-hari."
+    },
+    {
+      "question": "Apa bedanya JLPT dan JFT-Basic untuk syarat kerja SSW?",
+      "answer": "JLPT diselenggarakan secara terjadwal dua kali setahun (level N5 hingga N1). JFT-Basic (setara A2 / sekitar N4) berbasis komputer dan jadwal tesnya lebih sering tersedia sepanjang tahun sebagai salah satu syarat visa Tokutei Ginou (SSW)."
+    },
+    {
+      "question": "Berapa biaya kursus dan apakah bisa dicicil?",
+      "answer": "Rincian biaya menyesuaikan program (reguler, intensif JLPT, SSW, atau privat) serta mode belajar. Hubungi admin via WhatsApp untuk mendapatkan brosur biaya terbaru dan skema pembayaran bertahap."
+    },
+    {
+      "question": "Kalau sedang kerja shift atau kuliah, lebih cocok kelas mana?",
+      "answer": "Tersedia jadwal sore/malam (Live Online) serta Kelas Privat dengan jadwal fleksibel yang dapat disepakati bersama pengajar."
+    }
+  ]
+}
