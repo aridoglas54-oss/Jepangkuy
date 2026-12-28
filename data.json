@@ -1,6 +1,7 @@
 {
   "site": {
     "brandName": "JepangKuy",
+    "scheduleSheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/GANTI_ID_PUBLIKASI/pub?output=csv"
     "whatsappNumber": "6281234567890",
     "whatsappDisplay": "+62 812-3456-7890",
     "email": "info@jepangkuy.com",
