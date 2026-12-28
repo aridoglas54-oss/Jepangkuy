@@ -1,254 +1,1166 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kursus Bahasa Jepang Terbaik | Wujudkan Impianmu ke Jepang</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Poppins -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Poppins', sans-serif; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JepangKuy — Kursus Bahasa Jepang Denpasar &amp; Online</title>
+  <meta name="description" content="Kursus bahasa Jepang praktis untuk JLPT N5–N3, JFT-Basic, percakapan (kaiwa), dan persiapan kerja Tokutei Ginou (SSW). Tersedia kelas offline di Denpasar dan live online.">
+  <meta property="og:title" content="JepangKuy — Kursus Bahasa Jepang Denpasar &amp; Online">
+  <meta property="og:description" content="Belajar dari nol membaca Hiragana hingga siap ujian JLPT, JFT-Basic, dan wawancara kerja ke Jepang.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FAF8F4">
+
+  <!-- Favicon SVG ringan -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23C43226'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-size='36' fill='%23FAF8F4'%3E%E6%97%A5%3C/text%3E%3C/svg%3E">
+
+  <!-- Tipografi editorial -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+JP:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet terpisah (jika nanti dipecah ke subfolder /jlpt atau /ssw, ubah menjadi /style.css) -->
+  <link rel="stylesheet" href="./style.css">
 </head>
-<body class="bg-slate-50 text-slate-800">
+<body>
+  <a class="skip-link" href="#main">Langsung ke konten utama</a>
 
-    <!-- NAVBAR -->
-    <nav class="bg-white shadow-sm sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <div class="flex items-center space-x-2">
-                <span class="text-2xl font-bold text-red-600">Jepang<span class="text-slate-800">Kuy!</span></span>
-            </div>
-            <div class="hidden md:flex space-x-8 font-medium">
-                <a href="#home" class="hover:text-red-600 transition">Beranda</a>
-                <a href="#features" class="hover:text-red-600 transition">Keunggulan</a>
-                <a href="#classes" class="hover:text-red-600 transition">Pilihan Kelas</a>
-                <a href="#contact" class="hover:text-red-600 transition">Kontak</a>
-            </div>
-            <div>
-                <a href="#contact" class="bg-red-600 text-white px-5 py-2.5 rounded-full font-medium hover:bg-red-700 transition shadow-lg shadow-red-600/20">Daftar Sekarang</a>
-            </div>
-        </div>
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="Beranda JepangKuy">
+        <span class="hanko" aria-hidden="true">日</span>
+        <span>JepangKuy<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#metode">Metode</a>
+        <a href="#program">Program</a>
+        <a href="#jadwal">Jadwal</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#daftar" class="btn btn--dark btn--sm">Konsultasi Gratis</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav aria-label="Navigasi mobile">
+      <a href="#metode">Metode Belajar <span>01</span></a>
+      <a href="#cek-kelas">Cek Kelas Cocok <span>02</span></a>
+      <a href="#program">Program &amp; Silabus <span>03</span></a>
+      <a href="#jadwal">Jadwal Batch <span>04</span></a>
+      <a href="#faq">Pertanyaan Umum <span>05</span></a>
     </nav>
+    <div class="drawer-footer">
+      <a href="#daftar" class="btn btn--primary btn--full">Daftar / Konsultasi via WhatsApp</a>
+      <p class="drawer-address" id="drawerAddress"></p>
+    </div>
+  </div>
 
-    <!-- HERO SECTION (Bagian ini sudah dinaikkan posisinya) -->
-    <section id="home" class="relative bg-gradient-to-br from-slate-900 via-slate-800 to-red-950 text-white pt-10 pb-20 lg:pt-20 lg:pb-32 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid md:grid-cols-2 gap-10 items-center">
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-meta">
+            <span>DENPASAR &amp; LIVE ONLINE</span>
+            <span aria-hidden="true">·</span>
+            <strong id="heroBatch">Batch Januari 2027 Dibuka</strong>
+          </div>
+
+          <h1>Belajar bahasa Jepang yang benar-benar terpakai.</h1>
+          <p class="hero-lead">
+            Mulai dari nol mengenal Hiragana hingga siap mengikuti ujian JLPT, JFT-Basic, dan wawancara kerja Tokutei Ginou (SSW). Materi dirangkai bertahap supaya kamu tidak sekadar hafal rumus di buku.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#daftar" class="btn btn--primary">
+              Daftar Batch Terdekat
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#cek-kelas" class="btn btn--outline">Cek Kelas yang Cocok</a>
+          </div>
+
+          <dl class="hero-notes">
+            <div class="hero-note">
+              <dt>Format Kelas</dt>
+              <dd>Tatap muka &amp; live interaktif</dd>
+            </div>
+            <div class="hero-note">
+              <dt>Target Ujian</dt>
+              <dd>JLPT N5–N3 &amp; JFT-Basic A2</dd>
+            </div>
+            <div class="hero-note">
+              <dt>Jalur Karier</dt>
+              <dd>Persiapan interview SSW</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="vertical-caption" aria-hidden="true">一歩ずつ、確実に。</div>
+          <div class="poster-card">
+            <div class="poster-top">
+              <span class="jp-watermark" aria-hidden="true">日本語</span>
+              <span class="poster-stamp">Panduan Program</span>
+              <div class="poster-phrase">
+                <p class="jp-main">一歩ずつ、確実に。</p>
+                <p class="jp-romaji">Ippozutsu, kakujitsu ni.</p>
+                <p class="jp-meaning">Selangkah demi selangkah, tapi pasti sampai.</p>
+              </div>
+            </div>
+            <div class="poster-grid">
+              <div class="poster-cell">
+                <span class="label">Lokasi Offline</span>
+                <span class="value">Denpasar, Bali</span>
+              </div>
+              <div class="poster-cell">
+                <span class="label">Pemula Total</span>
+                <span class="value">Mulai dari Huruf</span>
+              </div>
+              <div class="poster-cell">
+                <span class="label">Evaluasi</span>
+                <span class="value">Simulasi Berkala</span>
+              </div>
+              <div class="poster-cell">
+                <span class="label">Konsultasi</span>
+                <span class="value">Gratis via WA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METODE BELAJAR -->
+    <section id="metode" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Cara kami mengajar</span>
+            <h2 class="section-title">Fokus paham konteks, bukan hafalan cepat lupa.</h2>
+          </div>
+          <p class="section-desc">
+            Banyak siswa mandek di tengah jalan karena latihan bicara ditunda terlalu lama. Di JepangKuy, pola kalimat selalu langsung dipasang ke situasi nyata.
+          </p>
+        </div>
+
+        <div class="method-list reveal">
+          <article class="method-row">
+            <div class="method-num">01</div>
+            <h3>Bicara sejak minggu pertama <span>会話 · Kaiwa</span></h3>
+            <p>Setiap bab baru ditutup dengan latihan dialog berpasangan—dari perkenalan diri, belanja di konbini, sampai menjelaskan jadwal kerja kepada atasan.</p>
+          </article>
+          <article class="method-row">
+            <div class="method-num">02</div>
+            <h3>Bunpou &amp; kanji bertahap <span>文法・漢字</span></h3>
+            <p>Materi tata bahasa dipecah ke porsi harian yang realistis agar bisa diikuti siswa sekolah, mahasiswa, maupun peserta yang belajar sepulang kerja.</p>
+          </article>
+          <article class="method-row">
+            <div class="method-num">03</div>
+            <h3>Simulasi ujian nyata <span>模擬試験</span></h3>
+            <p>Latihan soal berbatas waktu lengkap dengan pembahasan pola pengecoh pada bagian <em>choukai</em> (listening) dan <em>dokkai</em> (reading) JLPT / JFT-Basic.</p>
+          </article>
+          <article class="method-row">
+            <div class="method-num">04</div>
+            <h3>Etika &amp; simulasi interview <span>ビジネスマナー</span></h3>
+            <p>Khusus kelas karier SSW, peserta dibiasakan dengan aturan <em>keigo</em> dasar, <em>hou-ren-so</em>, serta latihan tanya jawab langsung menghadapi interviewer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TES REKOMENDASI KELAS INTERAKTIF -->
+    <section id="cek-kelas" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Bingung mulai dari mana?</span>
+            <h2 class="section-title">Cek kelas yang paling pas dalam 30 detik.</h2>
+          </div>
+          <p class="section-desc">Pilih kondisi kamu sekarang—hasil rekomendasi bisa langsung dikirim ke formulir pendaftaran di bawah.</p>
+        </div>
+
+        <div class="finder-box reveal">
+          <div class="finder-controls">
+            <fieldset class="finder-group">
+              <legend>1. Kemampuan bahasa Jepang kamu saat ini?</legend>
+              <div class="chip-row" data-quiz="level">
+                <button type="button" class="choice-chip" data-value="nol" aria-pressed="true">Nol sama sekali</button>
+                <button type="button" class="choice-chip" data-value="huruf" aria-pressed="false">Bisa Hiragana / Katakana</button>
+                <button type="button" class="choice-chip" data-value="n5" aria-pressed="false">Sudah level N5</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="finder-group">
+              <legend>2. Target utama belajar?</legend>
+              <div class="chip-row" data-quiz="goal">
+                <button type="button" class="choice-chip" data-value="dasar" aria-pressed="true">Dasar &amp; percakapan</button>
+                <button type="button" class="choice-chip" data-value="jlpt" aria-pressed="false">Lulus JLPT N4–N3</button>
+                <button type="button" class="choice-chip" data-value="ssw" aria-pressed="false">Kerja di Jepang (SSW)</button>
+                <button type="button" class="choice-chip" data-value="privat" aria-pressed="false">Jadwal fleksibel / privat</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="finder-group">
+              <legend>3. Mode belajar pilihan?</legend>
+              <div class="chip-row" data-quiz="mode">
+                <button type="button" class="choice-chip" data-value="Offline Denpasar" aria-pressed="true">Offline Denpasar</button>
+                <button type="button" class="choice-chip" data-value="Live Online" aria-pressed="false">Live Online</button>
+                <button type="button" class="choice-chip" data-value="Hybrid" aria-pressed="false">Hybrid</button>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="finder-result" aria-live="polite">
             <div>
-                <span class="bg-red-500/20 text-red-400 text-sm font-semibold px-4 py-1.5 rounded-full border border-red-500/30">🇯🇵 Kursus Bahasa Jepang Profesional</span>
-                <!-- mt-6 diubah jadi mt-4 agar lebih rapat ke atas -->
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mt-4 leading-tight">
-                    Kuasai Bahasa Jepang & Raih Masa Depanmu
-                </h1>
-                <!-- mt-6 diubah jadi mt-4 -->
-                <p class="mt-4 text-lg text-slate-300 leading-relaxed">
-                    Belajar dari dasar hingga lancar bersama pengajar berpengalaman. Persiapan JLPT, SSW, dan percakapan sehari-hari dengan metode yang interaktif dan mudah dipahami.
-                </p>
-                <!-- mt-8 diubah jadi mt-6 agar tombol lebih muat di layar HP -->
-                <div class="mt-6 flex flex-col sm:flex-row gap-4">
-                    <a href="#classes" class="bg-red-600 text-white text-center px-8 py-3.5 rounded-full font-semibold hover:bg-red-700 transition shadow-xl shadow-red-600/30">Lihat Pilihan Kelas</a>
-                    <a href="#contact" class="bg-white/15 text-white text-center px-8 py-3.5 rounded-full font-semibold hover:bg-white/25 transition border border-white/20">Hubungi Kami</a>
-                </div>
+              <span class="tag" id="recTag">Rekomendasi Utama</span>
+              <h3 id="recTitle">Kelas Dasar (N5)</h3>
+              <p id="recDesc"></p>
+              <ul class="finder-meta-list" id="recBullets"></ul>
             </div>
-            <div class="relative flex justify-center">
-                <div class="w-full max-w-md bg-white/10 backdrop-blur-md p-6 rounded-3xl border border-white/20 shadow-2xl mt-4 md:mt-0">
-                    <h3 class="text-xl font-bold mb-4">🌟 Kenapa Belajar di Sini?</h3>
-                    <ul class="space-y-3 text-slate-200">
-                        <li class="flex items-center space-x-3">✅ <span>Kurikulum berstandar internasional</span></li>
-                        <li class="flex items-center space-x-3">✅ <span>Jadwal kelas fleksibel (Online / Offline)</span></li>
-                        <li class="flex items-center space-x-3">✅ <span>Simulasi ujian JLPT rutin</span></li>
-                        <li class="flex items-center space-x-3">✅ <span>Bimbingan karier & SSW ke Jepang</span></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- KEUNGGULAN SECTION -->
-    <section id="features" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-3xl font-bold text-slate-900">Metode Belajar Unggulan Kami</h2>
-            <p class="mt-3 text-slate-600 max-w-2xl mx-auto">Kami merancang sistem pembelajaran agar Anda tidak hanya menghafal, tetapi benar-benar bisa menggunakan bahasa Jepang.</p>
-            
-            <div class="mt-16 grid md:grid-cols-3 gap-8 text-left">
-                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-xl flex items-center justify-center font-bold text-xl mb-6">🗣️</div>
-                    <h3 class="text-xl font-semibold mb-3">Fokus Percakapan (Kaiwa)</h3>
-                    <p class="text-slate-600 leading-relaxed">Berlatih berbicara sejak hari pertama dengan skenario percakapan dunia nyata di Jepang.</p>
-                </div>
-                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-xl flex items-center justify-center font-bold text-xl mb-6">📚</div>
-                    <h3 class="text-xl font-semibold mb-3">Persiapan JLPT (N5 - N3)</h3>
-                    <p class="text-slate-600 leading-relaxed">Bedah soal latihan, tata bahasa (bunpou), kanji, dan tips lulus ujian sertifikasi resmi.</p>
-                </div>
-                <div class="p-8 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition">
-                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-xl flex items-center justify-center font-bold text-xl mb-6">⛩️</div>
-                    <h3 class="text-xl font-semibold mb-3">Budaya & Etos Kerja</h3>
-                    <p class="text-slate-600 leading-relaxed">Membekali Anda dengan pengetahuan budaya kerja (business manner) yang krusial untuk bekerja di Jepang.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PILIHAN KELAS SECTION -->
-    <section id="classes" class="py-20 bg-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-3xl font-bold text-slate-900">Pilihan Kelas & Program</h2>
-            <p class="mt-3 text-slate-600 max-w-2xl mx-auto">Pilih program yang sesuai dengan target dan kebutuhan belajar Anda saat ini.</p>
-
-            <div class="mt-16 grid md:grid-cols-3 gap-8">
-                <!-- Kelas 1 -->
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200 flex flex-col justify-between">
-                    <div>
-                        <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full">Pemula</span>
-                        <h3 class="text-2xl font-bold mt-4">Kelas Dasar (N5)</h3>
-                        <p class="text-slate-500 mt-2 text-sm">Cocok untuk pemula total yang ingin mempelajari Hiragana, Katakana, dan dasar percakapan.</p>
-                        <ul class="mt-6 space-y-3 text-left text-sm text-slate-600">
-                            <li>✔️ 3x Pertemuan per minggu</li>
-                            <li>✔️ Modul & Audio Pembelajaran</li>
-                            <li>✔️ Durasi: 3 Bulan</li>
-                        </ul>
-                    </div>
-                    <div class="mt-8">
-                        <a href="#contact" class="block w-full bg-slate-900 text-white py-3 rounded-xl font-medium hover:bg-slate-800 transition">Pilih Kelas Ini</a>
-                    </div>
-                </div>
-
-                <!-- Kelas 2 -->
-                <div class="bg-white p-8 rounded-3xl shadow-lg border-2 border-red-600 flex flex-col justify-between relative">
-                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-red-600 text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider">Paling Populer</span>
-                    <div>
-                        <span class="bg-red-50 text-red-600 text-xs font-semibold px-3 py-1 rounded-full">Menengah</span>
-                        <h3 class="text-2xl font-bold mt-4">Persiapan JLPT (N4 - N3)</h3>
-                        <p class="text-slate-500 mt-2 text-sm">Fokus mendalam pada tata bahasa lanjutan, ratusan kanji, dan strategi lulus ujian resmi.</p>
-                        <ul class="mt-6 space-y-3 text-left text-sm text-slate-600">
-                            <li>✔️ 4x Pertemuan per minggu</li>
-                            <li>✔️ Tryout & Pembahasan Soal Rutin</li>
-                            <li>✔️ Durasi: 4 Bulan</li>
-                        </ul>
-                    </div>
-                    <div class="mt-8">
-                        <a href="#contact" class="block w-full bg-red-600 text-white py-3 rounded-xl font-medium hover:bg-red-700 transition">Pilih Kelas Ini</a>
-                    </div>
-                </div>
-
-                <!-- Kelas 3 -->
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200 flex flex-col justify-between">
-                    <div>
-                        <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full">Karier / SSW</span>
-                        <h3 class="text-2xl font-bold mt-4">Kelas Tokutei Ginou</h3>
-                        <p class="text-slate-500 mt-2 text-sm">Pelatihan khusus bahasa Jepang bidang kerja (hospitality, kaigo, manufaktur) siap kerja.</p>
-                        <ul class="mt-6 space-y-3 text-left text-sm text-slate-600">
-                            <li>✔️ Pendalaman Kosakata Industri</li>
-                            <li>✔️ Simulasi Interview Kerja</li>
-                            <li>✔️ Durasi: Fleksibel</li>
-                        </ul>
-                    </div>
-                    <div class="mt-8">
-                        <a href="#contact" class="block w-full bg-slate-900 text-white py-3 rounded-xl font-medium hover:bg-slate-800 transition">Pilih Kelas Ini</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- KONTAK & MEDIA SOSIAL SECTION -->
-    <section id="contact" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div>
-                    <h2 class="text-3xl font-bold text-slate-900">Hubungi Kami & Mulai Belajar</h2>
-                    <p class="mt-3 text-slate-600 leading-relaxed">Punya pertanyaan seputar jadwal, biaya, atau konsultasi kelas yang tepat? Jangan ragu untuk menghubungi tim kami melalui kontak di bawah ini.</p>
-                    
-                    <div class="mt-8 space-y-4">
-                        <div class="flex items-center space-x-4">
-                            <div class="w-12 h-12 bg-red-100 text-red-600 rounded-xl flex items-center justify-center font-bold">📱</div>
-                            <div>
-                                <p class="text-xs text-slate-500 uppercase font-semibold">WhatsApp Admin</p>
-                                <p class="text-lg font-bold text-slate-800">+62 812-3456-7890</p>
-                            </div>
-                        </div>
-                        <div class="flex items-center space-x-4">
-                            <div class="w-12 h-12 bg-red-100 text-red-600 rounded-xl flex items-center justify-center font-bold">✉️</div>
-                            <div>
-                                <p class="text-xs text-slate-500 uppercase font-semibold">Email Resmi</p>
-                                <p class="text-lg font-bold text-slate-800">info@jepangkuy.com</p>
-                            </div>
-                        </div>
-                        <div class="flex items-center space-x-4">
-                            <div class="w-12 h-12 bg-red-100 text-red-600 rounded-xl flex items-center justify-center font-bold">📍</div>
-                            <div>
-                                <p class="text-xs text-slate-500 uppercase font-semibold">Lokasi Belajar Offline</p>
-                                <p class="text-lg font-bold text-slate-800">Jl. Pelajar No. 45, Denpasar, Bali</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="bg-slate-900 text-white p-8 sm:p-10 rounded-3xl shadow-xl">
-                    <h3 class="text-2xl font-bold mb-2">Kirim Pesan Cepat</h3>
-                    <p class="text-slate-400 text-sm mb-6">Isi formulir ini dan kami akan segera menghubungi Anda via WhatsApp.</p>
-                    
-                    <form id="formPendaftaran" class="space-y-4">
-                        <div>
-                            <label class="block text-xs uppercase font-semibold text-slate-400 mb-2">Nama Lengkap</label>
-                            <input type="text" id="namaUser" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-red-500" placeholder="Contoh: Budi Santoso">
-                        </div>
-                        <div>
-                            <label class="block text-xs uppercase font-semibold text-slate-400 mb-2">Nomor WhatsApp</label>
-                            <input type="tel" id="waUser" required class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-red-500" placeholder="Contoh: 08123456789">
-                        </div>
-                        <div>
-                            <label class="block text-xs uppercase font-semibold text-slate-400 mb-2">Pilihan Program</label>
-                            <select id="programUser" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-red-500">
-                                <option value="Kelas Dasar (N5)">Kelas Dasar (N5)</option>
-                                <option value="Persiapan JLPT (N4 - N3)">Persiapan JLPT (N4 - N3)</option>
-                                <option value="Kelas Tokutei Ginou (SSW)">Kelas Tokutei Ginou (SSW)</option>
-                            </select>
-                        </div>
-                        <button type="submit" class="w-full bg-red-600 text-white font-semibold py-3.5 rounded-xl hover:bg-red-700 transition shadow-lg shadow-red-600/30 mt-2">Kirim Pesan Sekarang</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
-                <span class="text-xl font-bold text-white">Jepang<span class="text-red-500">Kuy!</span></span>
-                <p class="text-sm mt-1 text-slate-500">Platform kursus bahasa Jepang terpercaya dan interaktif.</p>
+              <button type="button" class="btn btn--primary btn--full" id="applyRecommendation">
+                Isi Formulir untuk Kelas Ini
+              </button>
             </div>
-            <div class="flex space-x-6 text-sm">
-                <a href="https://instagram.com" target="_blank" class="hover:text-white transition">Instagram (@jepangkuy)</a>
-                <a href="https://facebook.com" target="_blank" class="hover:text-white transition">Facebook Fanpage</a>
-                <a href="https://youtube.com" target="_blank" class="hover:text-white transition">YouTube Channel</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAM KELAS (DATA DARI data.json + FALLBACK) -->
+    <section id="program" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Program &amp; silabus</span>
+            <h2 class="section-title">Pilih jalur belajar sesuai target waktu.</h2>
+          </div>
+          <p class="section-desc">Setiap program mencakup modul digital, latihan audio, dan evaluasi rutin. Klik “Lihat Silabus” untuk rincian materi.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter kategori program">
+          <button type="button" class="filter-btn" data-filter="semua" aria-pressed="true">Semua</button>
+          <button type="button" class="filter-btn" data-filter="pemula" aria-pressed="false">Pemula</button>
+          <button type="button" class="filter-btn" data-filter="jlpt" aria-pressed="false">Ujian JLPT</button>
+          <button type="button" class="filter-btn" data-filter="karier" aria-pressed="false">Karier SSW</button>
+        </div>
+
+        <div class="program-grid reveal" id="programGrid"></div>
+      </div>
+    </section>
+
+    <!-- JADWAL BATCH (DATA DARI data.json + FALLBACK) -->
+    <section id="jadwal" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Jadwal batch terdekat</span>
+            <h2 class="section-title">Waktu belajar reguler &amp; kelas sore.</h2>
+          </div>
+          <p class="section-desc">Seluruh jam menggunakan zona waktu <strong>WITA (Bali)</strong>. Konfirmasikan ketersediaan kursi terbaru via admin sebelum transfer.</p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Program</th>
+                <th>Hari &amp; Jam (WITA)</th>
+                <th>Mode</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="scheduleBody"></tbody>
+          </table>
+        </div>
+        <p class="schedule-footnote">
+          Jika jadwal bertanda <strong>Penuh</strong>, kamu tetap bisa menulis catatan di formulir pendaftaran untuk masuk daftar tunggu batch berikutnya. Butuh jam khusus? Pilih <strong>Kelas Privat / Kaiwa</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROFIL PENGAJAR -->
+    <section id="pengajar" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Tim pengajar</span>
+            <h2 class="section-title">Didampingi pengajar yang sabar menjelaskan konteks.</h2>
+          </div>
+          <p class="section-desc">Ganti slot berikut dengan foto, nama asli, dan sertifikasi sensei kamu agar kepercayaan calon siswa makin kuat.</p>
+        </div>
+
+        <div class="sensei-grid reveal">
+          <!-- Ganti isi .sensei-photo dengan: <img src="sensei-1.jpg" alt="Nama Sensei" loading="lazy"> -->
+          <article class="sensei-card">
+            <div class="sensei-photo">
+              <span aria-hidden="true">先</span>
+              <small>Slot foto asli 4:3</small>
             </div>
+            <div class="sensei-body">
+              <span class="role">Pengajar Utama · Dasar &amp; Bunpou</span>
+              <h3>Nama Sensei 1</h3>
+              <p>Tambahkan latar belakang pendidikan, sertifikat JLPT (misalnya N2/N1), dan lama mengajar di sini.</p>
+            </div>
+          </article>
+          <article class="sensei-card">
+            <div class="sensei-photo">
+              <span aria-hidden="true">話</span>
+              <small>Slot foto asli 4:3</small>
+            </div>
+            <div class="sensei-body">
+              <span class="role">Pengajar Kaiwa · Pelafalan &amp; Budaya</span>
+              <h3>Nama Sensei 2</h3>
+              <p>Tambahkan pengalaman tinggal, kuliah, atau bekerja di Jepang untuk memperkuat kepercayaan calon siswa.</p>
+            </div>
+          </article>
+          <article class="sensei-card">
+            <div class="sensei-photo">
+              <span aria-hidden="true">職</span>
+              <small>Slot foto asli 4:3</small>
+            </div>
+            <div class="sensei-body">
+              <span class="role">Mentor Karier · SSW &amp; Interview</span>
+              <h3>Nama Sensei 3</h3>
+              <p>Tambahkan bidang spesialisasi industri seperti kaigo, hospitality, pengolahan makanan, atau manufaktur.</p>
+            </div>
+          </article>
         </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pt-8 border-t border-slate-900 text-center text-xs text-slate-600">
-            &copy; 2026 JepangKuy! All rights reserved.
+      </div>
+    </section>
+
+    <!-- FAQ (DATA DARI data.json + FALLBACK) -->
+    <section id="faq" class="section">
+      <div class="container faq-layout">
+        <div class="reveal">
+          <span class="eyebrow">Pertanyaan umum</span>
+          <h2 class="section-title">Hal yang paling sering ditanyakan sebelum daftar.</h2>
+          <p class="section-desc section-desc--spaced">Kalau masih ada hal yang ragu soal biaya, cicilan, atau perbedaan sertifikasi ujian, langsung hubungi admin—tidak wajib langsung mendaftar.</p>
         </div>
-    </footer>
 
-    <!-- SCRIPT WHATSAPP -->
-    <script>
-        document.getElementById('formPendaftaran').addEventListener('submit', function(event) {
-            event.preventDefault();
+        <div class="faq-list reveal" id="faqList"></div>
+      </div>
+    </section>
 
-            const nama = document.getElementById('namaUser').value;
-            const wa = document.getElementById('waUser').value;
-            const program = document.getElementById('programUser').value;
+    <!-- KONTAK & FORMULIR WHATSAPP -->
+    <section id="daftar" class="section section--dark">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Pendaftaran &amp; konsultasi</span>
+          <h2 class="section-title">Mulai obrolan ringan soal targetmu ke Jepang.</h2>
+          <p class="section-desc section-desc--spaced">Tanyakan jadwal, rincian biaya, atau konsultasikan kelas yang cocok. Pesanmu langsung terhubung ke WhatsApp admin.</p>
 
-            // PENTING: Ganti 6281234567890 dengan nomor WA Anda yang aktif (Awali dengan 62)
-            const nomorAdmin = "6281234567890"; 
+          <div class="contact-list">
+            <div class="contact-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <div>
+                <span class="label">WhatsApp Admin</span>
+                <a class="value" id="displayWa" href="#">+62 812-3456-7890</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <div>
+                <span class="label">Email Resmi</span>
+                <a class="value" id="displayEmail" href="#">info@jepangkuy.com</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <div>
+                <span class="label">Kelas Offline &amp; Jam Layanan</span>
+                <span class="value" id="displayAddress">Jl. Pelajar No. 45, Denpasar, Bali</span>
+                <span class="contact-sub" id="displayHours">Senin–Sabtu, 09.00–20.00 WITA</span>
+              </div>
+            </div>
+          </div>
+        </div>
 
-            const pesan = `Halo Admin JepangKuy!, saya ingin mendaftar kursus.%0A%0ANama: ${nama}%0ANo. WhatsApp: ${wa}%0AProgram Pilihan: ${program}%0A%0AMohon informasi lebih lanjut. Terima kasih!`;
+        <div class="form-card reveal" id="formCard">
+          <h3>Formulir Pesan Cepat</h3>
+          <p>Isi data singkat di bawah; kami akan menyiapkan format pesan otomatis menuju WhatsApp admin.</p>
 
-            const linkWhatsApp = `https://wa.me/${nomorAdmin}?text=${pesan}`;
-            window.location.href = linkWhatsApp;
+          <form id="formPendaftaran" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="namaUser">Nama lengkap</label>
+                <input type="text" id="namaUser" name="nama" autocomplete="name" placeholder="Nama panggilan / lengkap" required>
+                <span class="field-error" id="errNama"></span>
+              </div>
+              <div class="field">
+                <label for="waUser">Nomor WhatsApp</label>
+                <input type="tel" id="waUser" name="wa" autocomplete="tel" placeholder="08xxxxxxxxxx" required>
+                <span class="field-error" id="errWa"></span>
+              </div>
+              <div class="field">
+                <label for="programUser">Program pilihan</label>
+                <select id="programUser" name="program"></select>
+              </div>
+              <div class="field">
+                <label for="modeUser">Mode belajar</label>
+                <select id="modeUser" name="mode">
+                  <option value="Offline Denpasar">Offline Denpasar</option>
+                  <option value="Live Online">Live Online</option>
+                  <option value="Hybrid">Hybrid</option>
+                  <option value="Belum yakin, mohon saran">Belum yakin, mohon saran</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="catatanUser">Catatan tambahan <span class="field-optional">(opsional)</span></label>
+                <textarea id="catatanUser" name="catatan" placeholder="Misalnya: jadwal luang malam hari, atau target keberangkatan tahun depan..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full form-submit-btn">
+              Lanjutkan ke WhatsApp Admin
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+          </form>
+
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite">
+            <strong>Pesan siap dikirim.</strong> Jika WhatsApp tidak terbuka otomatis, gunakan tombol di bawah ini:
+            <div class="form-feedback-actions">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--dark btn--sm" id="fallbackWaLink">Buka WhatsApp</a>
+              <button type="button" class="btn btn--outline btn--sm" id="copyMsgBtn">Salin Pesan</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#home" class="brand brand--light">
+            <span class="hanko" aria-hidden="true">日</span>
+            <span>JepangKuy<span class="brand-dot">.</span></span>
+          </a>
+          <p class="footer-desc">
+            Lembaga kursus bahasa Jepang untuk pemula, ujian sertifikasi JLPT/JFT-Basic, dan persiapan kerja ke Jepang.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="#metode">Metode Belajar</a></li>
+            <li><a href="#program">Program &amp; Silabus</a></li>
+            <li><a href="#jadwal">Jadwal Batch</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Sosial Media</h4>
+          <ul class="footer-links" id="socialLinks"></ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear"></span> <span id="footerBrand">JepangKuy</span>. Seluruh hak dilindungi.</span>
+        <span class="mono">Denpasar · Bali · Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CTA MOBILE -->
+  <div class="mobile-cta-bar" id="mobileCtaBar">
+    <a href="#cek-kelas" class="btn btn--outline btn--sm">Cek Kelas</a>
+    <a href="#daftar" class="btn btn--primary btn--sm">Tanya via WA</a>
+  </div>
+
+  <!-- MODAL SILABUS -->
+  <dialog class="syllabus-modal" id="syllabusModal" aria-labelledby="modalTitle">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="modalCode">SILABUS</span>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal-close" id="closeModal" aria-label="Tutup silabus">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <ul class="modal-list" id="modalTopics"></ul>
+      <div class="modal-actions">
+        <button type="button" class="btn btn--primary" id="modalSelectBtn">Pilih Program Ini</button>
+        <button type="button" class="btn btn--outline" id="modalCancelBtn">Tutup</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* ========================================================================
+         1. HELPER KEAMANAN (Cegah karakter HTML rusak & skema URL berbahaya)
+         ======================================================================== */
+      const esc = (str = '') => String(str).replace(/[&<>"']/g, (c) => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+      }[c]));
+
+      const safeUrl = (raw = '#') => {
+        const s = String(raw).trim();
+        if (!s) return '#';
+        if (s.startsWith('#') || s.startsWith('./') || s.startsWith('/')) return esc(s);
+        try {
+          const parsed = new URL(s);
+          if (['https:', 'http:', 'mailto:', 'tel:'].includes(parsed.protocol)) {
+            return esc(parsed.href);
+          }
+        } catch {
+          // URL tidak valid -> jatuh ke '#'
+        }
+        return '#';
+      };
+
+      const normalizePhone = (raw = '') => {
+        const digits = String(raw).replace(/\D/g, '');
+        if (digits.startsWith('0')) return '62' + digits.slice(1);
+        return digits;
+      };
+
+      const isNonEmptyArray = (val) => Array.isArray(val) && val.length > 0;
+
+      /* ========================================================================
+         2. FALLBACK DATA — Dipakai langsung sebelum fetch selesai atau saat
+            data.json gagal dimuat (misalnya dibuka via file:// tanpa server)
+         ======================================================================== */
+      const FALLBACK_DATA = {
+        site: {
+          brandName: 'JepangKuy',
+          whatsappNumber: '6281234567890',
+          whatsappDisplay: '+62 812-3456-7890',
+          email: 'info@jepangkuy.com',
+          address: 'Jl. Pelajar No. 45, Denpasar, Bali',
+          hours: 'Senin–Sabtu, 09.00–20.00 WITA',
+          activeBatch: 'Batch Januari 2027 Dibuka',
+          socials: [
+            { label: 'Instagram (@jepangkuy)', url: 'https://instagram.com' },
+            { label: 'YouTube Channel', url: 'https://youtube.com' },
+            { label: 'TikTok (@jepangkuy)', url: 'https://tiktok.com' }
+          ]
+        },
+        programs: [
+          {
+            id: 'Kelas Dasar (N5)',
+            category: 'pemula',
+            code: 'Pemula · N5',
+            jp: '初級',
+            featured: false,
+            summary: 'Dirancang untuk pemula total. Belajar membaca Hiragana, Katakana, pola kalimat inti, dan percakapan harian.',
+            duration: '3 Bulan',
+            frequency: '3× seminggu',
+            mode: 'Offline / Online',
+            feeNote: 'Tersedia skema bertahap',
+            topics: [
+              'Penguasaan penuh huruf Hiragana & Katakana serta aturan pelafalan panjang/pendek.',
+              'Pengenalan kanji dasar harian yang paling sering ditemui di Jepang.',
+              'Pola tata bahasa N5: partikel inti, perubahan bentuk kata kerja (masu, te, nai).',
+              'Simulasi percakapan: perkenalan, waktu, belanja, arah jalan, dan jadwal harian.'
+            ]
+          },
+          {
+            id: 'Persiapan JLPT (N4 - N3)',
+            category: 'jlpt',
+            code: 'Populer · JLPT',
+            jp: '中級試験',
+            featured: true,
+            summary: 'Pembahasan tata bahasa lanjutan, perluasan kosakata & kanji, serta strategi menaklukkan soal listening dan reading.',
+            duration: '4 Bulan',
+            frequency: '4× seminggu',
+            mode: 'Offline / Hybrid / Online',
+            feeNote: 'Termasuk tryout berkala',
+            topics: [
+              'Pemetaan bunpou N4 menuju N3 dengan perbandingan pola yang sering tertukar.',
+              'Latihan baca cepat (dokkai) untuk teks panjang, memo, dan pengumuman.',
+              'Drill mendengarkan (choukai) berkecepatan asli ujian JLPT & JFT-Basic.',
+              'Tryout rutin lengkap dengan evaluasi nilai per bagian.'
+            ]
+          },
+          {
+            id: 'Kelas Tokutei Ginou (SSW)',
+            category: 'karier',
+            code: 'Karier · SSW',
+            jp: '特定技能',
+            featured: false,
+            summary: 'Pelatihan bahasa dan kosakata spesifik dunia kerja (hospitality, kaigo, manufaktur) plus simulasi wawancara kerja.',
+            duration: 'Fleksibel',
+            frequency: 'Intensif batch',
+            mode: 'Offline / Online',
+            feeNote: 'Bimbingan persiapan interview',
+            topics: [
+              'Kosakata dan instruksi operasional sesuai sektor kerja pilihan.',
+              'Dasar keigo (bahasa sopan) dan etos kerja Jepang (aisatsu, hou-ren-so).',
+              'Penyusunan perkenalan diri (jiko-shoukai) dan CV bergaya Jepang.',
+              'Simulasi tanya jawab interview dengan umpan balik langsung.'
+            ]
+          },
+          {
+            id: 'Kelas Privat / Kaiwa',
+            category: 'pemula',
+            code: '1-on-1 · Fleksibel',
+            jp: '個人会話',
+            featured: false,
+            summary: 'Belajar fokus satu lawan satu dengan jadwal bebas. Cocok untuk pekerja shift, persiapan liburan, atau kejar target cepat.',
+            duration: 'Paket sesi',
+            frequency: 'Bebas diatur',
+            mode: 'Online / Tatap muka',
+            feeNote: 'Materi sesuai kebutuhanmu',
+            topics: [
+              'Tes pemetaan awal singkat untuk menyusun kurikulum pribadi.',
+              'Porsi latihan bicara lebih tinggi dibanding kelas reguler.',
+              'Jadwal dapat dijadwalkan ulang sesuai ketentuan sebelum sesi.',
+              'Fokus bebas: kaiwa santai, JLPT kejar tayang, atau bahasa bisnis.'
+            ]
+          }
+        ],
+        schedules: [
+          {
+            program: 'Kelas Dasar (N5)',
+            label: 'Reguler Pagi',
+            hariJam: 'Senin, Rabu, Jumat · 09.00–11.00',
+            mode: 'Offline Denpasar',
+            status: 'terbuka',
+            note: 'Jadwal Reguler Pagi (Sen/Rab/Jum 09.00 WITA)'
+          },
+          {
+            program: 'Kelas Dasar (N5)',
+            label: 'Kelas Karyawan',
+            hariJam: 'Selasa, Kamis, Sabtu · 18.30–20.30',
+            mode: 'Live Online',
+            status: 'terbatas',
+            note: 'Jadwal Kelas Karyawan (Sel/Kam/Sab 18.30 WITA)'
+          },
+          {
+            program: 'Persiapan JLPT (N4 - N3)',
+            label: 'Intensif Ujian',
+            hariJam: 'Senin–Kamis · 16.00–18.00',
+            mode: 'Hybrid',
+            status: 'penuh',
+            note: 'Batch intensif sedang penuh — waiting list batch berikutnya'
+          },
+          {
+            program: 'Kelas Tokutei Ginou (SSW)',
+            label: 'Hospitality, Kaigo, Manufaktur',
+            hariJam: 'Menyesuaikan kelompok batch',
+            mode: 'Offline Denpasar',
+            status: 'konsultasi',
+            note: 'Konsultasi jadwal batch SSW'
+          }
+        ],
+        faqs: [
+          {
+            question: 'Apakah harus sudah bisa baca Hiragana sebelum masuk kelas N5?',
+            answer: 'Tidak perlu. Minggu-minggu awal Kelas Dasar (N5) dirancang khusus dari nol untuk mengenalkan Hiragana, Katakana, pelafalan dasar, dan ungkapan sehari-hari.'
+          },
+          {
+            question: 'Apa bedanya JLPT dan JFT-Basic untuk syarat kerja SSW?',
+            answer: 'JLPT diselenggarakan secara terjadwal dua kali setahun (level N5 hingga N1). JFT-Basic (setara A2 / sekitar N4) berbasis komputer dan jadwal tesnya lebih sering tersedia sepanjang tahun sebagai salah satu syarat visa Tokutei Ginou (SSW).'
+          },
+          {
+            question: 'Berapa biaya kursus dan apakah bisa dicicil?',
+            answer: 'Rincian biaya menyesuaikan program (reguler, intensif JLPT, SSW, atau privat) serta mode belajar. Hubungi admin via WhatsApp untuk mendapatkan brosur biaya terbaru dan skema pembayaran bertahap.'
+          },
+          {
+            question: 'Kalau sedang kerja shift atau kuliah, lebih cocok kelas mana?',
+            answer: 'Tersedia jadwal sore/malam (Live Online) serta Kelas Privat dengan jadwal fleksibel yang dapat disepakati bersama pengajar.'
+          }
+        ]
+      };
+
+      /* ========================================================================
+         3. STATE APLIKASI
+         ======================================================================== */
+      let activeSite = { ...FALLBACK_DATA.site };
+      let activePrograms = [...FALLBACK_DATA.programs];
+      let activeFilter = 'semua';
+      let currentModalProgram = '';
+      let lastMessage = '';
+
+      /* ========================================================================
+         4. FUNGSI RENDER (Aman dari XSS & mempertahankan state filter)
+         ======================================================================== */
+      const programGrid = document.getElementById('programGrid');
+      const scheduleBody = document.getElementById('scheduleBody');
+      const faqList = document.getElementById('faqList');
+      const programSelect = document.getElementById('programUser');
+
+      function renderSite(site) {
+        const merged = { ...FALLBACK_DATA.site, ...site };
+        merged.whatsappNumber = normalizePhone(merged.whatsappNumber) || FALLBACK_DATA.site.whatsappNumber;
+        activeSite = merged;
+
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        document.getElementById('footerBrand').textContent = merged.brandName;
+        document.getElementById('heroBatch').textContent = merged.activeBatch;
+
+        const waEl = document.getElementById('displayWa');
+        waEl.textContent = merged.whatsappDisplay;
+        waEl.href = `https://wa.me/${merged.whatsappNumber}`;
+
+        const emailEl = document.getElementById('displayEmail');
+        emailEl.textContent = merged.email;
+        emailEl.href = `mailto:${merged.email}`;
+
+        document.getElementById('displayAddress').textContent = merged.address;
+        document.getElementById('displayHours').textContent = merged.hours;
+        document.getElementById('drawerAddress').textContent = `${merged.address} · ${merged.hours}`;
+
+        const socials = isNonEmptyArray(merged.socials) ? merged.socials : FALLBACK_DATA.site.socials;
+        document.getElementById('socialLinks').innerHTML = socials
+          .map((s) => `<li><a href="${safeUrl(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`)
+          .join('');
+      }
+
+      function populateProgramSelect(programs) {
+        const prev = programSelect.value;
+        programSelect.innerHTML = programs
+          .map((p) => `<option value="${esc(p.id)}">${esc(p.id)}</option>`)
+          .join('');
+        if (prev && [...programSelect.options].some((o) => o.value === prev)) {
+          programSelect.value = prev;
+        }
+      }
+
+      function applyProgramFilter(filter) {
+        activeFilter = filter;
+        document.querySelectorAll('.filter-btn').forEach((btn) => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.filter === filter));
         });
-    </script>
+
+        let visibleCount = 0;
+        programGrid.querySelectorAll('.program-card').forEach((card) => {
+          const match = filter === 'semua' || card.dataset.category === filter;
+          card.classList.toggle('is-hidden', !match);
+          if (match) visibleCount += 1;
+        });
+
+        const emptyNote = programGrid.querySelector('.program-empty');
+        if (emptyNote) emptyNote.remove();
+        if (visibleCount === 0) {
+          programGrid.insertAdjacentHTML(
+            'beforeend',
+            '<div class="program-empty">Belum ada program pada kategori ini. Pilih <strong>Semua</strong> untuk melihat seluruh kelas.</div>'
+          );
+        }
+      }
+
+      function renderPrograms(programs) {
+        activePrograms = programs;
+        programGrid.innerHTML = programs.map((p) => `
+          <article class="program-card${p.featured ? ' is-featured' : ''}" data-category="${esc(p.category)}">
+            <div>
+              <div class="program-head">
+                <span class="program-code">${esc(p.code)}</span>
+                <span class="program-jp" aria-hidden="true">${esc(p.jp)}</span>
+              </div>
+              <h3>${esc(p.id)}</h3>
+              <p class="program-summary">${esc(p.summary)}</p>
+              <ul class="program-specs">
+                <li><strong>Durasi</strong>${esc(p.duration)}</li>
+                <li><strong>Pertemuan</strong>${esc(p.frequency)}</li>
+                <li><strong>Mode</strong>${esc(p.mode)}</li>
+                <li><strong>Keterangan</strong>${esc(p.feeNote)}</li>
+              </ul>
+            </div>
+            <div class="program-foot">
+              <span class="program-note">Biaya terbaru via admin</span>
+              <div class="program-btns">
+                <button type="button" class="btn btn--outline btn--sm open-syllabus" data-id="${esc(p.id)}">Lihat Silabus</button>
+                <button type="button" class="btn ${p.featured ? 'btn--primary' : 'btn--dark'} btn--sm pick-program" data-id="${esc(p.id)}">Pilih</button>
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        populateProgramSelect(programs);
+        applyProgramFilter(activeFilter);
+      }
+
+      function renderSchedules(rows) {
+        const statusMap = {
+          terbuka:    { cls: 'status--open',    text: 'Terbuka',      disabled: false },
+          terbatas:   { cls: 'status--limited', text: 'Sisa sedikit', disabled: false },
+          penuh:      { cls: 'status--closed',  text: 'Penuh',        disabled: true },
+          konsultasi: { cls: 'status--consult', text: 'Konsultasi',   disabled: false }
+        };
+
+        scheduleBody.innerHTML = rows.map((r) => {
+          const key = String(r.status || 'terbuka').trim().toLowerCase();
+          const st = statusMap[key] || statusMap.terbuka;
+          const actionBtn = st.disabled
+            ? '<button type="button" class="btn btn--outline btn--sm" disabled aria-disabled="true">Penuh</button>'
+            : `<button type="button" class="btn btn--outline btn--sm pick-schedule"
+                 data-program="${esc(r.program)}"
+                 data-mode="${esc(r.mode)}"
+                 data-note="${esc(r.note || r.label)}">Pilih</button>`;
+
+          return `
+            <tr class="${st.disabled ? 'is-full' : ''}">
+              <td>
+                <strong>${esc(r.program)}</strong><br>
+                <span class="mono schedule-sub">${esc(r.label)}</span>
+              </td>
+              <td>${esc(r.hariJam)}</td>
+              <td>${esc(r.mode)}</td>
+              <td><span class="status-pill ${st.cls}">${st.text}</span></td>
+              <td class="schedule-actions-cell">${actionBtn}</td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      function renderFaqs(items) {
+        faqList.innerHTML = items.map((item, idx) => `
+          <details class="faq-item"${idx === 0 ? ' open' : ''}>
+            <summary>
+              ${esc(item.question)}
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>${esc(item.answer)}</p>
+            </div>
+          </details>
+        `).join('');
+      }
+
+      /* ========================================================================
+         5. NAVIGASI, HEADER SCROLL, & BAR CTA MOBILE
+         ======================================================================== */
+      const header = document.getElementById('siteHeader');
+      const mobileCtaBar = document.getElementById('mobileCtaBar');
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+
+      const onScroll = () => {
+        const y = window.scrollY;
+        header.classList.toggle('is-scrolled', y > 16);
+        mobileCtaBar.classList.toggle('is-visible', y > 520);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      const setDrawer = (open) => {
+        mobileDrawer.classList.toggle('is-open', open);
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+        menuToggle.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      };
+
+      menuToggle.addEventListener('click', () => {
+        setDrawer(!mobileDrawer.classList.contains('is-open'));
+      });
+
+      mobileDrawer.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setDrawer(false));
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && mobileDrawer.classList.contains('is-open')) {
+          setDrawer(false);
+        }
+      });
+
+      /* ========================================================================
+         6. INTERAKSI PROGRAM, MODAL SILABUS, & TABEL JADWAL
+         ======================================================================== */
+      const prefillAndScroll = (programName, modeValue, noteText = '') => {
+        const modeSelect = document.getElementById('modeUser');
+        const noteInput = document.getElementById('catatanUser');
+        const formCard = document.getElementById('formCard');
+
+        if (programName && [...programSelect.options].some((o) => o.value === programName)) {
+          programSelect.value = programName;
+        }
+        if (modeValue && [...modeSelect.options].some((o) => o.value === modeValue)) {
+          modeSelect.value = modeValue;
+        }
+        if (noteText) {
+          noteInput.value = noteText;
+        }
+
+        document.getElementById('daftar').scrollIntoView({ behavior: 'smooth' });
+        formCard.classList.add('is-highlighted');
+        setTimeout(() => {
+          formCard.classList.remove('is-highlighted');
+          document.getElementById('namaUser').focus({ preventScroll: true });
+        }, 700);
+      };
+
+      document.querySelectorAll('.filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => applyProgramFilter(btn.dataset.filter));
+      });
+
+      const syllabusModal = document.getElementById('syllabusModal');
+
+      programGrid.addEventListener('click', (e) => {
+        const syllabusBtn = e.target.closest('.open-syllabus');
+        const pickBtn = e.target.closest('.pick-program');
+
+        if (syllabusBtn) {
+          const item = activePrograms.find((p) => p.id === syllabusBtn.dataset.id);
+          if (!item) return;
+          currentModalProgram = item.id;
+          document.getElementById('modalCode').textContent = item.code;
+          document.getElementById('modalTitle').textContent = item.id;
+          document.getElementById('modalDesc').textContent = item.summary;
+          const topics = Array.isArray(item.topics) ? item.topics : [];
+          document.getElementById('modalTopics').innerHTML = topics
+            .map((t) => `<li>${esc(t)}</li>`)
+            .join('');
+
+          if (typeof syllabusModal.showModal === 'function') {
+            syllabusModal.showModal();
+          } else {
+            syllabusModal.setAttribute('open', '');
+          }
+        }
+
+        if (pickBtn) {
+          prefillAndScroll(pickBtn.dataset.id);
+        }
+      });
+
+      const closeModal = () => {
+        if (typeof syllabusModal.close === 'function') {
+          syllabusModal.close();
+        } else {
+          syllabusModal.removeAttribute('open');
+        }
+      };
+
+      document.getElementById('closeModal').addEventListener('click', closeModal);
+      document.getElementById('modalCancelBtn').addEventListener('click', closeModal);
+      document.getElementById('modalSelectBtn').addEventListener('click', () => {
+        closeModal();
+        prefillAndScroll(currentModalProgram);
+      });
+      syllabusModal.addEventListener('click', (e) => {
+        if (e.target === syllabusModal) closeModal();
+      });
+
+      // Event delegation agar tombol "Pilih" tetap aktif setelah jadwal dimuat dari data.json
+      scheduleBody.addEventListener('click', (e) => {
+        const btn = e.target.closest('.pick-schedule');
+        if (!btn) return;
+        prefillAndScroll(btn.dataset.program, btn.dataset.mode, btn.dataset.note);
+      });
+
+      /* ========================================================================
+         7. REKOMENDASI KELAS INTERAKTIF
+         ======================================================================== */
+      const quizState = { level: 'nol', goal: 'dasar', mode: 'Offline Denpasar' };
+
+      const computeRecommendation = () => {
+        if (quizState.goal === 'privat') {
+          return {
+            tag: 'Paling Fleksibel',
+            title: 'Kelas Privat / Kaiwa',
+            desc: 'Karena jadwal atau targetmu spesifik, format 1-on-1 memungkinkan kecepatan dan topik belajar langsung mengikuti kebutuhanmu.',
+            bullets: ['Jadwal bebas diatur ulang', 'Materi disesuaikan hasil tes awal', `Mode pilihan: ${quizState.mode}`]
+          };
+        }
+        if (quizState.goal === 'ssw') {
+          return {
+            tag: 'Fokus Karier Jepang',
+            title: 'Kelas Tokutei Ginou (SSW)',
+            desc: quizState.level === 'nol'
+              ? 'Mulai dari fondasi huruf lalu masuk bertahap ke jalur kosakata industri dan latihan wawancara kerja SSW.'
+              : 'Kamu bisa langsung mengarahkan fokus ke kosakata sektor kerja pilihan, keigo dasar, dan simulasi interview.',
+            bullets: ['Latihan interview & etos kerja', 'Kosakata industri pilihan', `Mode pilihan: ${quizState.mode}`]
+          };
+        }
+        if (quizState.goal === 'jlpt' || quizState.level === 'n5') {
+          return {
+            tag: 'Fokus Sertifikasi',
+            title: 'Persiapan JLPT (N4 - N3)',
+            desc: quizState.level === 'nol'
+              ? 'Rekomendasi jalur: bangun dasar di N5 lebih dulu, lalu lanjut ke kelas persiapan JLPT N4–N3 agar tidak keteteran.'
+              : 'Cocok untuk langsung naik kelas ke tata bahasa lanjutan, ratusan kanji, serta latihan soal berbatas waktu.',
+            bullets: ['4× pertemuan intensif/minggu', 'Tryout rutin & bahas soal', `Mode pilihan: ${quizState.mode}`]
+          };
+        }
+        return {
+          tag: 'Rekomendasi Pemula',
+          title: 'Kelas Dasar (N5)',
+          desc: 'Langkah paling aman untuk membangun pondasi Hiragana, Katakana, tata bahasa inti, dan percaya diri berbicara sejak awal.',
+          bullets: ['3× pertemuan/minggu (3 bulan)', 'Tidak perlu bisa baca huruf sebelumnya', `Mode pilihan: ${quizState.mode}`]
+        };
+      };
+
+      const renderQuiz = () => {
+        const rec = computeRecommendation();
+        document.getElementById('recTag').textContent = rec.tag;
+        document.getElementById('recTitle').textContent = rec.title;
+        document.getElementById('recDesc').textContent = rec.desc;
+        document.getElementById('recBullets').innerHTML = rec.bullets
+          .map((b) => `<li>${esc(b)}</li>`)
+          .join('');
+      };
+
+      document.querySelectorAll('[data-quiz]').forEach((group) => {
+        const key = group.dataset.quiz;
+        group.querySelectorAll('.choice-chip').forEach((chip) => {
+          chip.addEventListener('click', () => {
+            quizState[key] = chip.dataset.value;
+            group.querySelectorAll('.choice-chip').forEach((c) => {
+              c.setAttribute('aria-pressed', String(c === chip));
+            });
+            renderQuiz();
+          });
+        });
+      });
+
+      document.getElementById('applyRecommendation').addEventListener('click', () => {
+        const rec = computeRecommendation();
+        const note = `Hasil cek kelas: level "${quizState.level}", target "${quizState.goal}".`;
+        prefillAndScroll(rec.title, quizState.mode, note);
+      });
+
+      /* ========================================================================
+         8. FORMULIR PENDAFTARAN WHATSAPP
+         ======================================================================== */
+      const form = document.getElementById('formPendaftaran');
+      const feedback = document.getElementById('formFeedback');
+      const fallbackLink = document.getElementById('fallbackWaLink');
+      const copyBtn = document.getElementById('copyMsgBtn');
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        const nama = document.getElementById('namaUser').value.trim();
+        const waClean = normalizePhone(document.getElementById('waUser').value.trim());
+        const program = programSelect.value;
+        const mode = document.getElementById('modeUser').value;
+        const catatan = document.getElementById('catatanUser').value.trim();
+
+        const errNama = document.getElementById('errNama');
+        const errWa = document.getElementById('errWa');
+        errNama.textContent = '';
+        errWa.textContent = '';
+
+        let valid = true;
+        if (nama.length < 2) {
+          errNama.textContent = 'Mohon isi nama lengkap kamu.';
+          valid = false;
+        }
+        if (waClean.length < 9 || waClean.length > 15) {
+          errWa.textContent = 'Masukkan nomor WhatsApp yang valid.';
+          valid = false;
+        }
+        if (!valid) return;
+
+        const lines = [
+          `Halo Admin ${activeSite.brandName}, saya ingin berkonsultasi / mendaftar kursus.`,
+          '',
+          `Nama: ${nama}`,
+          `No. WhatsApp: +${waClean}`,
+          `Program Pilihan: ${program}`,
+          `Mode Belajar: ${mode}`
+        ];
+        if (catatan) lines.push(`Catatan: ${catatan}`);
+        lines.push('', 'Mohon info jadwal terdekat dan rincian biaya. Terima kasih!');
+
+        lastMessage = lines.join('\n');
+        const waUrl = `https://wa.me/${activeSite.whatsappNumber}?text=${encodeURIComponent(lastMessage)}`;
+
+        fallbackLink.href = waUrl;
+        feedback.classList.add('is-visible');
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        if (!lastMessage) return;
+        try {
+          await navigator.clipboard.writeText(lastMessage);
+          const original = copyBtn.textContent;
+          copyBtn.textContent = 'Tersalin!';
+          setTimeout(() => { copyBtn.textContent = original; }, 1800);
+        } catch {
+          copyBtn.textContent = 'Gagal menyalin';
+        }
+      });
+
+      /* ========================================================================
+         9. ANIMASI REVEAL ON SCROLL
+         ======================================================================== */
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      /* ========================================================================
+         10. INISIALISASI INSTAN + MUAT data.json DENGAN FALLBACK PER BAGIAN
+         ======================================================================== */
+      renderSite(FALLBACK_DATA.site);
+      renderPrograms(FALLBACK_DATA.programs);
+      renderSchedules(FALLBACK_DATA.schedules);
+      renderFaqs(FALLBACK_DATA.faqs);
+      renderQuiz();
+
+      async function loadSiteData() {
+        try {
+          const res = await fetch('./data.json', { cache: 'no-store' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = await res.json();
+
+          if (data && typeof data === 'object') {
+            if (data.site && typeof data.site === 'object') renderSite(data.site);
+            if (isNonEmptyArray(data.programs)) renderPrograms(data.programs);
+            if (isNonEmptyArray(data.schedules)) renderSchedules(data.schedules);
+            if (isNonEmptyArray(data.faqs)) renderFaqs(data.faqs);
+          }
+        } catch (err) {
+          console.warn('data.json tidak dapat dimuat; halaman tetap memakai data cadangan.', err);
+        }
+      }
+
+      loadSiteData();
+    })();
+  </script>
 </body>
 </html>
